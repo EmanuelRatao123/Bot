@@ -1,0 +1,16 @@
+{
+  "name": "meu-bot-render",
+  "version": "1.0.0",
+  "description": "Um bot para Discord hospedado no Render",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=16.9.0"
+  }
+}
